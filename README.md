@@ -12,4 +12,12 @@ A Flask-based reconnaissance tool with an AI-generated findings summary. Given a
 
 ---
 
+### Pod Vulnerability Scanner
+A port scanner and vulnerability signature matcher built for the ethical hacking course pentest pod. Scans a target IP for open ports/services, grabs service banners, and flags known-vulnerable signatures (vsftpd 2.3.4 backdoor, Samba usermap_script RCE, cleartext Telnet), with a Gradio web interface for running scans.
+
+**Tech:** Python, python-nmap, Gradio
+**Repo:** [pod-vulnerability-scanner](https://github.com/jessecerv1/pod-vulnerability-scanner)
+
+---
+
 More projects added as coursework and independent builds progress.
