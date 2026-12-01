@@ -20,4 +20,12 @@ A port scanner and vulnerability signature matcher built for the ethical hacking
 
 ---
 
+### Lab Port Scan
+An AI-assisted Flask tool that runs a light TCP connect scan against an approved lab target, lists open ports and detected services with banners, and summarizes the findings in plain English. Locked to the lab host — any other target is rejected server-side.
+
+**Tech:** Python, Flask, sockets, OpenAI API (with local fallback summary)
+**Repo:** [web-scan-tool](https://github.com/jessecerv1/web-scan-tool)
+
+---
+
 More projects added as coursework and independent builds progress.
